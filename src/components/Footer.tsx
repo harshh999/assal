@@ -67,6 +67,23 @@ export function Footer() {
           </p>
           <p>Good Times. Great Sips. Since {BUSINESS_INFO.established}.</p>
         </div>
+
+        <div className="mt-5 border-t border-[#FFF8ED]/15 pt-4 text-left text-xs text-[#FFF8ED]/75 sm:text-center">
+          <p className="font-medium text-[#FFF8ED]/90">
+            Website &amp; Digital Menu by Lazlle &amp; Co.
+          </p>
+          <p className="mt-1">
+            Want a QR Menu like this for your business? Get in touch with{" "}
+            <a
+              href="https://www.lazlle.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-[#E9A23B] underline underline-offset-4 transition-colors hover:text-white"
+            >
+              Lazlle &amp; Co.
+            </a>
+          </p>
+        </div>
       </div>
     </footer>
   );
